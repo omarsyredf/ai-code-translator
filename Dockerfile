@@ -1,5 +1,5 @@
-# Use the official Node.js image as the base image
-FROM node:14
+# Use the official Node.js LTS image as the base image
+FROM node:20-slim
 
 # Set the working directory inside the container
 WORKDIR /app
@@ -13,8 +13,14 @@ RUN npm ci
 # Copy the rest of the application code to the working directory
 COPY . .
 
-# Expose the port the app will run on
-EXPOSE 3001
+# Build the application for production
+RUN npm run build
 
-# Start the application
-CMD ["npm", "run", "dev"]
+# Expose the port the app will run on
+EXPOSE 3000
+
+# Run as non-root user for security
+USER node
+
+# Start the application in production mode
+CMD ["npm", "start"]
