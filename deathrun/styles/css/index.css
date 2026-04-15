@@ -1,0 +1,309 @@
+*{
+	font-family: sans-serif;
+	margin: 0;
+	padding: 0;
+}
+
+body{
+	background: url('../img/bg.png');
+	background-color: black;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+}
+
+table{
+	width: 100%;
+	max-width: 100%;
+	color: #fff;
+	font-size: 12px;
+	text-align: center;
+	border-collapse: separate;
+	border-spacing: 0 2px;
+}
+
+.tr-own{
+	background: #5b0000 !important
+}
+
+#table-header{
+	background: #222222 !important;
+	color: #dddddd;
+	border-bottom: 3px solid #080808;
+}
+
+#player-pos_td{margin: auto;text-align: center;}
+
+img{
+	border: none !important;
+}
+
+th{
+	padding: 5px;
+}
+
+#players-table td{
+	border: 0 solid black;
+	border-top-width: 1px;
+	border-bottom-width: 1px;
+}
+
+td {
+    line-height: 25px;
+    vertical-align: middle;
+    font-weight: 500;
+}
+
+#players-table tr:nth-child(even) {
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+#players-table tr:nth-child(odd){
+	background-color: rgba(0, 0, 0, 0.225);
+}
+
+#players-table tr:hover {
+    background-color: black !important;
+}
+
+.flex{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.justify-center{
+	justify-content: center;
+}
+
+.justify-between{
+	justify-content: space-between;
+}
+
+#container-player{
+	width: 25px;
+	height: 25px;
+}
+
+#player-pos{
+	width: 20px;
+	height: 20px;
+}
+
+#footer{
+    padding-bottom: 20px;
+    padding-top: 20px;
+    display: block;
+    width: max-content;
+    margin-inline: auto;
+}
+
+#footer > *{
+	position: absolute;
+}
+
+#footer a,
+#footer span {
+    color: #ddd;
+    font-size: 10px;
+}
+
+#footer span{
+}
+
+#footer div{
+	right: 10px;
+}
+
+#footer a{
+    margin-left: 8px;
+}
+
+.column{
+	flex-direction: column;
+}
+
+#countries-btn, #top-btn, #top_usp-btn, #stats-btn, #top_jumps-btn{
+    color: #cfcfcf;
+    text-align: center;
+    display: inline-block;
+    vertical-align: middle;
+    padding: 10px 5px;
+}
+
+a#top_jumps-btn {
+    right: 204px;
+}
+
+#container-header_img a span{
+	vertical-align: top;
+	color: #aeaeae;
+	font-size: 13px;
+}
+
+#container-header_img a img {
+    max-width: 15px;
+}
+
+#container-header_img a:hover span {
+    color: white;
+}
+
+a#top_usp-btn {
+    right: 291px;
+}
+
+a#top-btn {
+    right: 381px;
+}
+
+#countries-btn {
+    right: 101px;
+}
+
+#stats-btn{
+    right: 8px;
+}
+
+#home-btn{
+    font-size: 16px;
+    right: 220px;
+}
+
+#arrow{
+    display: none;
+    width: 0;
+    height: 0;
+    margin-left: 2px;
+    vertical-align: middle;
+    border-top: 4px solid transparent;
+    border-bottom: 4px solid transparent;
+    border-left: 4px dashed;
+    border-right: 4px solid transparent;
+}
+
+#container-header_img{
+	background-color: #222;
+	position: relative;
+	display: block;
+	text-align: center;
+}
+
+#logo{
+	width: 20%;
+	height: 55px;
+	vertical-align: bottom;
+}
+
+button{
+	background: none;
+	border: none;
+	outline: none;
+	cursor: pointer;
+}
+
+h1, a{
+	color: white;
+}
+
+#header-text, #header-map {
+    font-size: 18px;
+}
+
+h4{
+	font-size: 18px;
+	color: #ccc;
+}
+
+a{
+	text-decoration: none;
+}
+
+#header{
+	margin-inline: auto;
+	padding: 20px;
+}
+
+#overlay{
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #00000061;
+    z-index: -1;
+}
+
+#skill-level{
+	font-weight: 800;
+	padding-left: 6px;
+	line-height: 17px;
+	padding-right: 6px;
+    	border-radius: 5px;
+	text-align: center;
+	display: inline-block;
+}
+
+#container-player_country{
+	width: 20px;
+    	height: 16px;
+}
+
+#skill-level{
+	width: max-content;
+	margin-inline: auto;
+}
+
+#divisor{
+    height: 85px;
+    width: 2px;
+    background: white;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+
+#player-name:hover, #footer:hover{
+	color: #007acc;
+}
+
+@media screen and (max-height: 350px){
+	td{
+		line-height: 1.42857143 !important;
+		font-weight: bold !important;
+		font-size: 11px !important;
+	}
+
+	#player-pos{
+		width: 15px !important;
+		height: 15px !important;
+	}
+
+	#header{
+		padding: 10px !important;
+	}
+
+	#container-player_country{
+		width: 12px !important;
+		height: 9px !important;
+	}
+
+	#divisor{
+		height: 50px !important;	
+	}
+
+	#star1, #star2, #star3, #star4, #star5{
+		font-size: 20px !important;
+	}
+
+	#container-header_img, #logo{
+		height: 35px !important;
+	}
+
+	#header-map, #header-text{
+		font-size: 15px !important;
+	}
+
+	#container-header_img a span{
+		font-size: 10px;
+	}
+}
